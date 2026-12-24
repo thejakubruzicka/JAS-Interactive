@@ -64,7 +64,7 @@
       state: 'In progress',
       goal: 'Boot straight into our own desktop.',
       check: 'The image boots into MintDE, the desktop matches the design, and Restart and Shut Down work.',
-      note: 'It runs in virtual machines and has met its first real laptop. The new look arrives with beta 1.'
+      note: 'It runs in virtual machines and has met its first real laptop. Beta 2 brings a new Control Centre.'
     },
     {
       name: 'MintOS apps',
@@ -72,7 +72,7 @@
       state: 'In progress',
       goal: 'Give the desktop apps that feel like one family.',
       check: 'Every app in the Dock opens and does its job, and the top bar shows its menus.',
-      note: 'The Store, Settings, Clock and Weather are our own. Text Editor, Photos, Documents, Archives, Screenshot and Calculator are KDE apps in a MintOS skin. Music and our own calculator are next.'
+      note: 'The Store, Settings, Browser, Clock, Weather, Music, Calculator and Paint+ are our own. Text Editor, Photos, Documents, Archives and Screenshot are KDE apps in a MintOS skin.'
     },
     {
       name: 'Polish',
@@ -80,7 +80,7 @@
       state: 'In progress',
       goal: 'Glass, Dock dots, light and dark.',
       check: 'The Dock blurs what is behind it. Light and dark switch from Settings.',
-      note: 'All of it works. Now the light look, the side panel and the Control Centre are getting their shine for beta 1.'
+      note: 'All of it works. Beta 2 polishes the icons, the Launchpad and the Control Centre.'
     },
     {
       name: 'Install',
@@ -88,7 +88,7 @@
       state: 'In progress',
       goal: 'Put MintOS on a disk and keep it up to date.',
       check: 'The image installs to an empty virtual disk and boots from it. Updates come from the MintOS repository.',
-      note: 'Our installer already puts MintOS on a virtual disk. Real disks come once it has earned it.'
+      note: 'The installer now names the systems it finds on your disks. For now, a newer version still means installing again.'
     },
     {
       name: 'Release 27.0',
@@ -123,7 +123,7 @@
       state: 'Probíhá',
       goal: 'Nastartovat rovnou do vlastního desktopu.',
       check: 'Obraz se spustí do MintDE, plocha odpovídá návrhu a funguje Restartovat i Vypnout.',
-      note: 'Běží ve virtuálních strojích a má za sebou první skutečný notebook. Nový vzhled přijde s betou 1.'
+      note: 'Běží ve virtuálních strojích a má za sebou první skutečný notebook. Beta 2 přináší nové Ovládací centrum.'
     },
     {
       name: 'Aplikace',
@@ -131,7 +131,7 @@
       state: 'Probíhá',
       goal: 'Dát desktopu aplikace, které působí jako jedna rodina.',
       check: 'Každá aplikace v Docku se otevře a dělá, co má. Horní lišta ukazuje její nabídky.',
-      note: 'Obchod, Nastavení, Hodiny a Počasí jsou naše vlastní. Textový editor, Fotky, Dokumenty, Archivy, Snímek obrazovky a Kalkulačka jsou aplikace KDE v kabátu MintOS. Na řadě je Hudba a vlastní kalkulačka.'
+      note: 'Obchod, Nastavení, Prohlížeč, Hodiny, Počasí, Hudba, Kalkulačka a Paint+ jsou naše vlastní. Textový editor, Fotky, Dokumenty, Archivy a Snímek obrazovky jsou aplikace KDE v kabátu MintOS.'
     },
     {
       name: 'Vyladění',
@@ -139,7 +139,7 @@
       state: 'Probíhá',
       goal: 'Sklo, tečky v Docku, světlý a tmavý režim.',
       check: 'Dock rozostří, co je za ním. Světlý a tmavý režim se přepíná v Nastavení.',
-      note: 'Všechno funguje. Světlý vzhled, boční panel a Ovládací centrum teď ladíme pro betu 1.'
+      note: 'Všechno funguje. Beta 2 ladí ikony, Launchpad a Ovládací centrum.'
     },
     {
       name: 'Instalace',
@@ -147,7 +147,7 @@
       state: 'Probíhá',
       goal: 'Dostat MintOS na disk a udržovat ho aktuální.',
       check: 'Obraz se nainstaluje na prázdný virtuální disk a naběhne z něj. Aktualizace chodí z repozitáře MintOS.',
-      note: 'Náš instalátor už MintOS na virtuální disk dostane. Na skutečné ho pustíme, až si to zaslouží.'
+      note: 'Instalátor teď pojmenuje systémy, které na discích najde. Novější verze se prozatím pořád instaluje znovu.'
     },
     {
       name: 'Vydání 27.0',
