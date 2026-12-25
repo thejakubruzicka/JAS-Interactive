@@ -59,12 +59,12 @@
       note: ''
     },
     {
-      name: 'MintDE 6.0',
+      name: 'MintDE 6.1',
       current: true,
       state: 'In progress',
       goal: 'Boot straight into our own desktop.',
       check: 'The image boots into MintDE, the desktop matches the design, and Restart and Shut Down work.',
-      note: 'It runs in virtual machines, and the alpha met its first real laptop. Beta 1 brings the new look.'
+      note: 'Beta 3 brings MintDE 6.1, with a new Spotlight, a new Alt+Tab and windows that fly into the Dock. It runs in virtual machines and has met its first real laptop.'
     },
     {
       name: 'MintOS apps',
@@ -72,7 +72,7 @@
       state: 'In progress',
       goal: 'Give the desktop apps that feel like one family.',
       check: 'Every app in the Dock opens and does its job, and the top bar shows its menus.',
-      note: 'The Store, Settings, Clock, Weather, Music and Calculator are our own. Text Editor, Photos, Documents, Archives and Screenshot are KDE apps in a MintOS skin. A browser of our own comes next.'
+      note: 'The Store, Settings, Files, Browser, Clock, Weather, Music, Calculator and Paint+ are our own. Text Editor, Photos, Documents, Archives and Screenshot are KDE apps in a MintOS skin.'
     },
     {
       name: 'Polish',
@@ -80,7 +80,7 @@
       state: 'In progress',
       goal: 'Glass, Dock dots, light and dark.',
       check: 'The Dock blurs what is behind it. Light and dark switch from Settings.',
-      note: 'All of it works, and beta 1 adds the light look, the side panel and the Control Centre.'
+      note: 'All of it works. Beta 3 adds Neon, our own icons for files and folders, and a preview of clear windows.'
     },
     {
       name: 'Install',
@@ -88,7 +88,7 @@
       state: 'In progress',
       goal: 'Put MintOS on a disk and keep it up to date.',
       check: 'The image installs to an empty virtual disk and boots from it. Updates come from the MintOS repository.',
-      note: 'Beta 1 installs to a disk, tested on virtual ones so far. For now, a newer version means installing again.'
+      note: 'MintOS now starts from its stick without a login screen. For now, a newer version still means installing again.'
     },
     {
       name: 'Release 27.0',
@@ -118,12 +118,12 @@
       note: ''
     },
     {
-      name: 'MintDE 6.0',
+      name: 'MintDE 6.1',
       current: true,
       state: 'Probíhá',
       goal: 'Nastartovat rovnou do vlastního desktopu.',
       check: 'Obraz se spustí do MintDE, plocha odpovídá návrhu a funguje Restartovat i Vypnout.',
-      note: 'Běží ve virtuálních strojích a alfa má za sebou první skutečný notebook. Beta 1 přináší nový vzhled.'
+      note: 'Beta 3 přináší MintDE 6.1: nový Spotlight, nový Alt+Tab a okna, která odlétají do Docku. Běží ve virtuálních strojích a má za sebou první skutečný notebook.'
     },
     {
       name: 'Aplikace',
@@ -131,7 +131,7 @@
       state: 'Probíhá',
       goal: 'Dát desktopu aplikace, které působí jako jedna rodina.',
       check: 'Každá aplikace v Docku se otevře a dělá, co má. Horní lišta ukazuje její nabídky.',
-      note: 'Obchod, Nastavení, Hodiny, Počasí, Hudba a Kalkulačka jsou naše vlastní. Textový editor, Fotky, Dokumenty, Archivy a Snímek obrazovky jsou aplikace KDE v kabátu MintOS. Na řadě je vlastní prohlížeč.'
+      note: 'Obchod, Nastavení, Soubory, Prohlížeč, Hodiny, Počasí, Hudba, Kalkulačka a Paint+ jsou naše vlastní. Textový editor, Fotky, Dokumenty, Archivy a Snímek obrazovky jsou aplikace KDE v kabátu MintOS.'
     },
     {
       name: 'Vyladění',
@@ -139,7 +139,7 @@
       state: 'Probíhá',
       goal: 'Sklo, tečky v Docku, světlý a tmavý režim.',
       check: 'Dock rozostří, co je za ním. Světlý a tmavý režim se přepíná v Nastavení.',
-      note: 'Všechno funguje a beta 1 přidává světlý vzhled, boční panel a Ovládací centrum.'
+      note: 'Všechno funguje. Beta 3 přidává Neon, vlastní ikony souborů a složek a na zkoušku průhledná okna.'
     },
     {
       name: 'Instalace',
@@ -147,7 +147,7 @@
       state: 'Probíhá',
       goal: 'Dostat MintOS na disk a udržovat ho aktuální.',
       check: 'Obraz se nainstaluje na prázdný virtuální disk a naběhne z něj. Aktualizace chodí z repozitáře MintOS.',
-      note: 'Beta 1 se umí nainstalovat na disk, zatím vyzkoušeno na virtuálních. Novější verze se prozatím instaluje znovu.'
+      note: 'MintOS teď naběhne z USB disku bez přihlašovací obrazovky. Novější verze se prozatím pořád instaluje znovu.'
     },
     {
       name: 'Vydání 27.0',
