@@ -222,7 +222,7 @@
     });
   });
 
-  /* ---------- Option switch (mintUI page): one panel shown at a time ---------- */
+  /* ---------- Option switch: one panel shown at a time ---------- */
 
   document.querySelectorAll('[data-tabs]').forEach(function (group) {
     var tabs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
