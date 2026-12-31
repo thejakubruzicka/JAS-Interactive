@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Download MintOS 27 beta 3 — J.A.S. Interactive</title>
-  <meta name="description" content="Download MintOS 27 beta 3. Run it from a USB stick or install it. What it needs, how to try it and its checksum.">
+  <title>Download MintOS 27 Release Candidate — J.A.S. Interactive</title>
+  <meta name="description" content="Download MintOS 27 Release Candidate. Run it from a USB stick or install it. What it needs, how to try it and its checksum.">
   <meta name="theme-color" content="#161617">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/download/">
@@ -45,17 +45,17 @@
     <section class="hero hero-dark on-dark" aria-labelledby="hero-title">
       <div class="wrap">
         <img class="hero-icon reveal" src="../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="">
-        <p class="hero-name reveal">MintOS 27 beta 3</p>
+        <p class="hero-name reveal">MintOS 27 Release Candidate</p>
         <h1 class="display reveal" id="hero-title">Try it before<br>it’s ripe.</h1>
-        <p class="lede reveal">Start it from a USB stick and look around. Like it? Now you can install it too.</p>
+        <p class="lede reveal">Start it from a USB stick and look around. Like it? Install it. Older computers with a BIOS can join in now, too.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="https://mintos.lowtech.cz/iso/mintos27-27.0-beta3-2026.12.24-x86_64.iso?v=ab5494c9">Download beta 3</a>
+          <a class="btn btn-primary" href="https://mintos.lowtech.cz/iso/mintos27-27.0-rc-2026.12.31-x86_64.iso?v=63ebcc4a">Download the Release Candidate</a>
           <a class="link-arrow" href="#before">Read this first</a>
         </div>
-        <p class="caption reveal">ISO image, 1.84 GB, 24 December 2026. For 64-bit PCs with UEFI.</p>
+        <p class="caption reveal">ISO image, 1.80 GB, 31 December 2026. For 64-bit PCs with UEFI or a BIOS.</p>
       </div>
       <figure class="reveal">
-        <div class="monitor"><img src="../../assets/b3-desk-settings-light.webp" width="1600" height="900" alt="MintOS in light mode, shown in Czech: Settings over a river landscape, and a Dock with colourful icons."></div>
+        <div class="monitor"><img src="../../assets/rc-corners-en.webp" width="1600" height="900" alt="MintOS in dark mode: Settings with four kinds of window corners over a river landscape at night, and a Dock with colourful icons."></div>
         <figcaption class="caption">Captured in a test virtual machine.</figcaption>
       </figure>
     </section>
@@ -64,8 +64,8 @@
     <section class="section section-white" id="before" aria-labelledby="before-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <h2 class="h2" id="before-title">It’s a beta. Be gentle.</h2>
-          <p class="lede">Things will break. Don’t make it your only computer yet.</p>
+          <h2 class="h2" id="before-title">It’s a candidate. Be gentle.</h2>
+          <p class="lede">Something may still break. Don’t make it your only computer yet.</p>
         </header>
         <div class="cards">
           <article class="card reveal">
@@ -96,7 +96,7 @@
             <h3>In a virtual machine</h3>
             <ol class="steps">
               <li>Create a machine for 64-bit Linux</li>
-              <li>Turn on UEFI (EFI) in its settings</li>
+              <li>Turn on UEFI (EFI) in its settings, or stay with the BIOS. Both work</li>
               <li>Attach the ISO as its CD drive</li>
               <li>Start it. The desktop opens by itself</li>
             </ol>
@@ -105,8 +105,8 @@
             <h3>From a USB stick</h3>
             <ol class="steps">
               <li>Write the ISO to a stick of 4 GB or more, for example with balenaEtcher. This erases the stick</li>
-              <li>Turn off Secure Boot: the image isn’t signed</li>
-              <li>Start the computer from the stick, in UEFI mode. If the picture stays black, start again and choose “safe graphics”</li>
+              <li>Turn off Secure Boot if the computer has it: the image isn’t signed</li>
+              <li>Start the computer from the stick. If the picture stays black, start again, hold the space bar and choose “safe graphics”</li>
               <li>Wait for the desktop. It opens without a login</li>
             </ol>
           </div>
@@ -124,9 +124,10 @@
           <div>
             <h3>What we already know</h3>
             <ul>
-              <li>Coming from an earlier beta? There’s no update yet, so install again. <strong>That erases the disk</strong></li>
-              <li>What’s new in beta 3 was tried in just one test system. The big round of tests is still ahead</li>
-              <li>NVIDIA and Broadcom drivers haven’t been tried on real cards</li>
+              <li>Coming from a beta? Install again. <strong>That erases the disk</strong></li>
+              <li>Software Update is in Settings, but it isn’t switched on in this image. The next version will mean installing again, too</li>
+              <li>We tested it in virtual machines. Starting with a BIOS hasn’t been tried on a real old computer yet</li>
+              <li>NVIDIA and Broadcom drivers haven’t been tried on real cards, nor the headphone card with real headphones</li>
               <li>Clear Windows is a preview. If something looks wrong, turn it off in Appearance</li>
               <li>Printing isn’t there yet. Apps can save a PDF</li>
             </ul>
@@ -142,11 +143,11 @@
           <h2 class="h2" id="download-title">The small print.</h2>
         </header>
         <dl class="specs reveal">
-          <div class="spec-row"><dt>Version</dt><dd>27.0 beta 3, 24 December 2026</dd></div>
-          <div class="spec-row"><dt>File</dt><dd><code class="inline" style="overflow-wrap: anywhere;">mintos27-27.0-beta3-2026.12.24-x86_64.iso</code><br>1.84 GB (1,836,050,432 bytes)</dd></div>
-          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" style="overflow-wrap: anywhere;">ab5494c94d2156096de2d729c77701362b86fc3184d4db067c2a13e3d087adec</code></dd></div>
+          <div class="spec-row"><dt>Version</dt><dd>27.0 Release Candidate, 31 December 2026</dd></div>
+          <div class="spec-row"><dt>File</dt><dd><code class="inline" style="overflow-wrap: anywhere;">mintos27-27.0-rc-2026.12.31-x86_64.iso</code><br>1.80 GB (1,799,473,152 bytes)</dd></div>
+          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" style="overflow-wrap: anywhere;">63ebcc4a0496c8147ddaf17cee545cd95c162d6dc205959b843d97192a1755f7</code></dd></div>
           <div class="spec-row"><dt>Check the file</dt><dd>Mac and Linux: <code class="inline">shasum -a 256 file.iso</code><br>Windows: <code class="inline">certutil -hashfile file.iso SHA256</code></dd></div>
-          <div class="spec-row"><dt>Computer</dt><dd>64-bit (x86-64) with UEFI. BIOS-only computers won’t start it. Installing needs a disk of 20 GB or more.</dd></div>
+          <div class="spec-row"><dt>Computer</dt><dd>64-bit (x86-64), with UEFI or a BIOS. Installing needs a disk of 20 GB or more.</dd></div>
           <div class="spec-row"><dt>Language</dt><dd>English and Czech</dd></div>
           <div class="spec-row"><dt>All builds</dt><dd><a class="link-arrow" href="https://mintos.lowtech.cz/">mintos.lowtech.cz</a> (in Czech)</dd></div>
         </dl>
@@ -174,6 +175,6 @@
     </div>
   </footer>
 
-  <script src="../../js/site-20.js"></script>
+  <script src="../../js/site-21.js"></script>
 </body>
 </html>

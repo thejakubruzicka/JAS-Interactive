@@ -86,6 +86,24 @@
       <div class="monitor reveal"><img src="../../assets/b3-switcher.webp" width="1280" height="800" loading="lazy" alt="Alt+Tab v MintDE: sloupec karet u levého okraje s živými náhledy Nastavení, Hudby, Počasí a Hodin."></div>
     </section>
 
+    <!-- ============ LOCK SCREEN ============ -->
+    <section class="section section-black on-dark" id="lock" aria-labelledby="lock-title">
+      <div class="wrap">
+        <header class="section-head reveal" style="margin-bottom: 36px;">
+          <h2 class="h2" id="lock-title">Nejdřív čas.<br>Potom vy.</h2>
+          <p class="lede">Zamčená obrazovka ukáže jen hodiny nad vaším obrázkem nebo videem. Wi-Fi, zvuk, jas a hudba fungují i bez hesla.</p>
+        </header>
+        <div class="seg-row"><div class="seg" data-scenes="lock-stage" role="group" aria-label="Zamykací obrazovka">
+          <button type="button" aria-pressed="true">Zamčeno</button>
+          <button type="button" aria-pressed="false">Ovládací centrum</button>
+        </div></div>
+      </div>
+      <div class="monitor scenes reveal" id="lock-stage" style="margin-top: 32px;">
+        <img class="is-on" src="../../assets/rc-lock-cs.webp" width="1600" height="900" loading="lazy" alt="Zamčená obrazovka MintDE: datum a velké skleněné hodiny nad noční krajinou s řekou.">
+        <img src="../../assets/rc-lockcentre-cs.webp" width="1600" height="900" loading="lazy" alt="Zamčená obrazovka s otevřeným Ovládacím centrem: co potřebuje heslo, má malý zámek.">
+      </div>
+    </section>
+
     <!-- ============ LIGHT AND DARK ============ -->
     <section class="section section-white" id="mood" aria-labelledby="mood-title">
       <div class="wrap">
@@ -159,6 +177,18 @@
             <span class="glyph"><img src="../../assets/icons/pointer.svg" width="30" height="30" alt=""></span>
             <p><strong>Ukazatel s hranou.</strong> Černý, s obrysem bílým, červeným, nebo ve vaší barvě.</p>
           </article>
+          <article class="find reveal">
+            <span class="glyph"><img src="../../assets/icons/corner.svg" width="30" height="30" alt=""></span>
+            <p><strong>Zaoblete si je.</strong> Čtyři druhy rohů, od hranatých po hodně kulaté. Okna se přizpůsobí hned.</p>
+          </article>
+          <article class="find reveal">
+            <img src="../../assets/icons/light/help.svg" width="58" height="58" loading="lazy" alt="">
+            <p><strong>Nevíte si rady? Zeptejte se.</strong> Kulatý ? v okně otevře hned vedle tipy k aplikaci.</p>
+          </article>
+          <article class="find reveal">
+            <span class="glyph"><img src="../../assets/icons/headphones.svg" width="30" height="30" alt=""></span>
+            <p><strong>Sluchátka jako na dlani.</strong> Připojte je a zvuk přejde za nimi. Karta ukáže i baterie, pokud je sluchátka hlásí.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -168,7 +198,7 @@
       <div class="wrap">
         <header class="section-head reveal">
           <h2 class="h2" id="apps-title">Jedna rodina. Spousta talentů.</h2>
-          <p class="lede">Obchod, Nastavení, Soubory, Prohlížeč, Hodiny, Počasí, Hudba, Kalkulačka a Paint+ jsou naše vlastní. Ostatní jsou osvědčené aplikace KDE a Linuxu, které jsme oblékli.</p>
+          <p class="lede">Obchod, Nastavení, Soubory, Prohlížeč, Hodiny, Počasí, Hudba, Kalkulačka, Paint+ a Systémové prostředky jsou naše vlastní. Ostatní jsou osvědčené aplikace KDE a Linuxu, které jsme oblékli.</p>
         </header>
         <ul class="family reveal">
           <li><img src="../../assets/icons/dark/store.svg" width="76" height="76" loading="lazy" alt="">Obchod</li>
@@ -180,6 +210,7 @@
           <li><img src="../../assets/icons/dark/music.svg" width="76" height="76" loading="lazy" alt="">Hudba</li>
           <li><img src="../../assets/icons/dark/calculator.svg" width="76" height="76" loading="lazy" alt="">Kalkulačka</li>
           <li><img src="../../assets/icons/dark/paint.svg" width="76" height="76" loading="lazy" alt="">Paint+</li>
+          <li><img src="../../assets/icons/dark/resources.svg" width="76" height="76" loading="lazy" alt="">Systémové prostředky</li>
           <li><img src="../../assets/icons/dark/texteditor.svg" width="76" height="76" loading="lazy" alt="">Textový editor</li>
           <li><img src="../../assets/icons/dark/photos.svg" width="76" height="76" loading="lazy" alt="">Fotky</li>
           <li><img src="../../assets/icons/dark/documents.svg" width="76" height="76" loading="lazy" alt="">Dokumenty</li>
@@ -203,7 +234,7 @@
           <div class="spec-row"><dt>Obchod</dt><dd>Aplikace z Flathubu a balíčky Archu</dd></div>
           <div class="spec-row"><dt>Data o počasí</dt><dd>Open-Meteo. Odesílá se jen poloha města, které si vyberete.</dd></div>
           <div class="spec-row"><dt>Písmo</dt><dd>Inter</dd></div>
-          <div class="spec-row"><dt>Stav</dt><dd>Součást MintOS 27 beta 3. Běží ve virtuálních strojích a běžel i na prvním skutečném notebooku. <a class="link-arrow" href="../mintos27/#phases">Cesta k 27.0</a></dd></div>
+          <div class="spec-row"><dt>Stav</dt><dd>Součást MintOS 27 Release Candidate. Běží ve virtuálních strojích a běžel i na prvním skutečném notebooku. <a class="link-arrow" href="../mintos27/#phases">Cesta k 27.0</a></dd></div>
         </dl>
       </div>
     </section>
@@ -229,6 +260,6 @@
     </div>
   </footer>
 
-  <script src="../../js/site-20.js"></script>
+  <script src="../../js/site-21.js"></script>
 </body>
 </html>

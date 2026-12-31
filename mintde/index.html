@@ -97,6 +97,24 @@
       <div class="monitor reveal"><img src="../assets/b3-switcher.webp" width="1280" height="800" loading="lazy" alt="Alt+Tab in MintDE, shown in Czech: a column of cards at the left edge with live pictures of Settings, Music, Weather and Clock."></div>
     </section>
 
+    <!-- ============ LOCK SCREEN ============ -->
+    <section class="section section-black on-dark" id="lock" aria-labelledby="lock-title">
+      <div class="wrap">
+        <header class="section-head reveal" style="margin-bottom: 36px;">
+          <h2 class="h2" id="lock-title">First the time.<br>Then you.</h2>
+          <p class="lede">A locked screen shows just the clock, over your picture or a video. Wi-Fi, sound, brightness and music work without the password.</p>
+        </header>
+        <div class="seg-row"><div class="seg" data-scenes="lock-stage" role="group" aria-label="Lock screen">
+          <button type="button" aria-pressed="true">Locked</button>
+          <button type="button" aria-pressed="false">Control Center</button>
+        </div></div>
+      </div>
+      <div class="monitor scenes reveal" id="lock-stage" style="margin-top: 32px;">
+        <img class="is-on" src="../assets/rc-lock-en.webp" width="1600" height="900" loading="lazy" alt="The locked screen of MintDE: the date and a large glass clock over a river landscape at night.">
+        <img src="../assets/rc-lockcentre-en.webp" width="1600" height="900" loading="lazy" alt="The locked screen with Control Center open: what needs the password has a small lock.">
+      </div>
+    </section>
+
     <!-- ============ LIGHT AND DARK ============ -->
     <section class="section section-white" id="mood" aria-labelledby="mood-title">
       <div class="wrap">
@@ -170,6 +188,18 @@
             <span class="glyph"><img src="../assets/icons/pointer.svg" width="30" height="30" alt=""></span>
             <p><strong>A pointer with an edge.</strong> Black, outlined in white, in red or in your own colour.</p>
           </article>
+          <article class="find reveal">
+            <span class="glyph"><img src="../assets/icons/corner.svg" width="30" height="30" alt=""></span>
+            <p><strong>Round it your way.</strong> Four kinds of corners, from square to very round. Your windows follow at once.</p>
+          </article>
+          <article class="find reveal">
+            <img src="../assets/icons/light/help.svg" width="58" height="58" loading="lazy" alt="">
+            <p><strong>Stuck? Ask.</strong> The round ? of a window opens tips for its app, right beside it.</p>
+          </article>
+          <article class="find reveal">
+            <span class="glyph"><img src="../assets/icons/headphones.svg" width="30" height="30" alt=""></span>
+            <p><strong>Your headphones, at a glance.</strong> Connect them and the sound follows. A card shows their batteries, if they report them.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -179,7 +209,7 @@
       <div class="wrap">
         <header class="section-head reveal">
           <h2 class="h2" id="apps-title">One family. Many talents.</h2>
-          <p class="lede">The Store, Settings, Files, Browser, Clock, Weather, Music, Calculator and Paint+ are our own. The rest are trusted KDE and Linux apps, dressed by us.</p>
+          <p class="lede">The Store, Settings, Files, Browser, Clock, Weather, Music, Calculator, Paint+ and System Resources are our own. The rest are trusted KDE and Linux apps, dressed by us.</p>
         </header>
         <ul class="family reveal">
           <li><img src="../assets/icons/dark/store.svg" width="76" height="76" loading="lazy" alt="">Store</li>
@@ -191,6 +221,7 @@
           <li><img src="../assets/icons/dark/music.svg" width="76" height="76" loading="lazy" alt="">Music</li>
           <li><img src="../assets/icons/dark/calculator.svg" width="76" height="76" loading="lazy" alt="">Calculator</li>
           <li><img src="../assets/icons/dark/paint.svg" width="76" height="76" loading="lazy" alt="">Paint+</li>
+          <li><img src="../assets/icons/dark/resources.svg" width="76" height="76" loading="lazy" alt="">System Resources</li>
           <li><img src="../assets/icons/dark/texteditor.svg" width="76" height="76" loading="lazy" alt="">Text Editor</li>
           <li><img src="../assets/icons/dark/photos.svg" width="76" height="76" loading="lazy" alt="">Photos</li>
           <li><img src="../assets/icons/dark/documents.svg" width="76" height="76" loading="lazy" alt="">Documents</li>
@@ -214,7 +245,7 @@
           <div class="spec-row"><dt>Store</dt><dd>Apps from Flathub and Arch’s own packages</dd></div>
           <div class="spec-row"><dt>Weather data</dt><dd>Open-Meteo. Only the position of the city you pick is sent.</dd></div>
           <div class="spec-row"><dt>Font</dt><dd>Inter</dd></div>
-          <div class="spec-row"><dt>Status</dt><dd>In MintOS 27 beta 3. Runs in virtual machines and has run on a first real laptop. <a class="link-arrow" href="../mintos27/#phases">See the roadmap</a></dd></div>
+          <div class="spec-row"><dt>Status</dt><dd>In the MintOS 27 Release Candidate. Runs in virtual machines and has run on a first real laptop. <a class="link-arrow" href="../mintos27/#phases">See the roadmap</a></dd></div>
         </dl>
       </div>
     </section>
@@ -240,6 +271,6 @@
     </div>
   </footer>
 
-  <script src="../js/site-20.js"></script>
+  <script src="../js/site-21.js"></script>
 </body>
 </html>
