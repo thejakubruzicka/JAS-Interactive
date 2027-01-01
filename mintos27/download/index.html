@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Download MintOS 27 Release Candidate — J.A.S. Interactive</title>
-  <meta name="description" content="Download MintOS 27 Release Candidate. Run it from a USB stick or install it. What it needs, how to try it and its checksum.">
+  <title>Download MintOS 27 Release Candidate 2 — J.A.S. Interactive</title>
+  <meta name="description" content="Download MintOS 27 Release Candidate 2. Run it from a USB stick or install it. What it needs, how to try it and its checksum.">
   <meta name="theme-color" content="#161617">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/download/">
@@ -44,17 +44,17 @@
     <section class="hero hero-dark on-dark" aria-labelledby="hero-title">
       <div class="wrap">
         <img class="hero-icon reveal" src="../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="">
-        <p class="hero-name reveal">MintOS 27 Release Candidate</p>
+        <p class="hero-name reveal">MintOS 27 Release Candidate 2</p>
         <h1 class="display reveal" id="hero-title">Try it before<br>it’s ripe.</h1>
-        <p class="lede reveal">Start it from a USB stick and look around. Like it? Install it. Older computers with a BIOS can join in now, too.</p>
+        <p class="lede reveal">Start it from a USB stick and look around. Like it? Install it. Older computers with a BIOS can join in, too.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="https://mintos.lowtech.cz/iso/mintos27-27.0-rc-2026.12.31-x86_64.iso?v=63ebcc4a">Download the Release Candidate</a>
+          <a class="btn btn-primary" href="https://mintos.lowtech.cz/iso/mintos27-27.0-rc2-2027.01.01-x86_64.iso?v=64a443de">Download Release Candidate 2</a>
           <a class="link-arrow" href="#before">Read this first</a>
         </div>
-        <p class="caption reveal">ISO image, 1.80 GB, 31 December 2026. For 64-bit PCs with UEFI or a BIOS.</p>
+        <p class="caption reveal">ISO image, 1.79 GB, 1 January 2027. For 64-bit PCs with UEFI or a BIOS.</p>
       </div>
       <figure class="reveal">
-        <div class="monitor"><img src="../../assets/rc-corners-en.webp" width="1600" height="900" alt="MintOS in dark mode: Settings with four kinds of window corners over a river landscape at night, and a Dock with colourful icons."></div>
+        <div class="monitor"><img src="../../assets/rc2-spot-en.webp" width="1600" height="900" alt="MintOS in dark mode: Spotlight with all apps over a river landscape at night, widgets beside it and the Dock below."></div>
         <figcaption class="caption">Captured in a test virtual machine.</figcaption>
       </figure>
     </section>
@@ -123,10 +123,12 @@
           <div>
             <h3>What we already know</h3>
             <ul>
-              <li>Coming from a beta? Install again. <strong>That erases the disk</strong></li>
-              <li>Software Update is in Settings, but it isn’t switched on in this image. The next version will mean installing again, too</li>
+              <li>Coming from a beta or the first Release Candidate? Install again, one last time. <strong>That erases the disk</strong></li>
+              <li>From this version on, new ones come through Software Update in Settings. The next version will be the first to arrive that way</li>
               <li>We tested it in virtual machines. Starting with a BIOS hasn’t been tried on a real old computer yet</li>
               <li>NVIDIA and Broadcom drivers haven’t been tried on real cards, nor the headphone card with real headphones</li>
+              <li>Quick Share has met only a simulated phone, not a real one</li>
+              <li>After hibernation the login screen stays dark until you press a key</li>
               <li>Clear Windows is a preview. If something looks wrong, turn it off in Appearance</li>
               <li>Printing isn’t there yet. Apps can save a PDF</li>
             </ul>
@@ -142,12 +144,13 @@
           <h2 class="h2" id="download-title">The small print.</h2>
         </header>
         <dl class="specs reveal">
-          <div class="spec-row"><dt>Version</dt><dd>27.0 Release Candidate, 31 December 2026</dd></div>
-          <div class="spec-row"><dt>File</dt><dd><code class="inline" style="overflow-wrap: anywhere;">mintos27-27.0-rc-2026.12.31-x86_64.iso</code><br>1.80 GB (1,799,473,152 bytes)</dd></div>
-          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" style="overflow-wrap: anywhere;">63ebcc4a0496c8147ddaf17cee545cd95c162d6dc205959b843d97192a1755f7</code></dd></div>
+          <div class="spec-row"><dt>Version</dt><dd>27.0 Release Candidate 2, 1 January 2027</dd></div>
+          <div class="spec-row"><dt>File</dt><dd><code class="inline" style="overflow-wrap: anywhere;">mintos27-27.0-rc2-2027.01.01-x86_64.iso</code><br>1.79 GB (1,793,409,024 bytes)</dd></div>
+          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" style="overflow-wrap: anywhere;">64a443de3b30ca2b5861d5a3f8c7a1ce587e97d5453b8629c1e16fdf66f5298e</code></dd></div>
           <div class="spec-row"><dt>Check the file</dt><dd>Mac and Linux: <code class="inline">shasum -a 256 file.iso</code><br>Windows: <code class="inline">certutil -hashfile file.iso SHA256</code></dd></div>
           <div class="spec-row"><dt>Computer</dt><dd>64-bit (x86-64), with UEFI or a BIOS. Installing needs a disk of 20 GB or more.</dd></div>
           <div class="spec-row"><dt>Language</dt><dd>English and Czech</dd></div>
+          <div class="spec-row"><dt>Credits</dt><dd>Quick Share in MintOS is a modified version based on <a href="https://github.com/asulwer/rquickshare">asulwer/rquickshare</a>. It isn’t an official one, and asulwer/rquickshare does not make or support it. Martin André wrote the original RQuickShare, and Aaron Sulwer continues it. Screenshots is made with <a href="https://github.com/flameshot-org/flameshot">Flameshot</a> by flameshot-org. Both are under the GNU GPL 3, and the source of our versions is in the image, in <code class="inline" style="overflow-wrap: anywhere;">/usr/share/mintde/apps</code>.</dd></div>
           <div class="spec-row"><dt>All builds</dt><dd><a class="link-arrow" href="https://mintos.lowtech.cz/">mintos.lowtech.cz</a> (in Czech)</dd></div>
         </dl>
       </div>
@@ -173,6 +176,6 @@
     </div>
   </footer>
 
-  <script src="../../js/site-21.js"></script>
+  <script src="../../js/site-22.js"></script>
 </body>
 </html>
